@@ -9,7 +9,7 @@ router.post('/', async (req, res) => {
 
   //security
   const apiKey = req.header('x-api-key');
-   if (!apiKey) {
+   if (!apiKey || apiKey !== 'hggjgghggfyhfgyyfyfyjy') {
     return res.status(403).json({ error: 'Unknown request' });
   }
 
